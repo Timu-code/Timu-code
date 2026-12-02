@@ -21,17 +21,18 @@
 <br clear="all"/>
 
 <!-- 2행: Tech Stack(왼쪽) + 3D 기여도 그래프(오른쪽) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%230D1117&bgOpacity=100&text=%23FFFFFF&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0">
-  <source media="(prefers-color-scheme: light)" srcset="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%23FFFFFF&bgOpacity=100&text=%23000000&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0">
-  <img align="left" src="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%23FFFFFF&bgOpacity=100&text=%23000000&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0" width="48%" alt="Developer Stack">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
-  <img align="right" src="./profile-3d-contrib/profile-green-animate.svg" width="48%" alt="3D contribution graph">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%230D1117&bgOpacity=100&text=%23FFFFFF&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0">
+    <source media="(prefers-color-scheme: light)" srcset="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%23FFFFFF&bgOpacity=100&text=%23000000&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0">
+    <img align="top" src="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%23FFFFFF&bgOpacity=100&text=%23000000&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0" width="47%" alt="Developer Stack">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
+    <img align="top" src="./profile-3d-contrib/profile-green-animate.svg" width="47%" alt="3D contribution graph">
+  </picture>
+</p>
 
 <br clear="all"/>
 
