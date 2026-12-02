@@ -4,16 +4,16 @@
 <!-- 1행: 이름(왼쪽) + 음악 위젯(오른쪽) -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Nunito&weight=850&size=50&duration=2000&pause=99999&color=FFFFFF&vCenter=true&width=420&height=130&lines=SangGwon+Lee">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Nunito&weight=850&size=50&duration=2000&pause=99999&color=000000&vCenter=true&width=420&height=130&lines=SangGwon+Lee">
-    <img align="middle" src="https://readme-typing-svg.demolab.com?font=Nunito&weight=850&size=50&duration=2000&pause=99999&color=000000&vCenter=true&width=420&height=130&lines=SangGwon+Lee" width="54%" alt="SangGwon Lee" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Nunito&weight=850&size=76&duration=2000&pause=99999&color=FFFFFF&vCenter=true&width=550&height=130&lines=SangGwon+Lee">
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Nunito&weight=850&size=76&duration=2000&pause=99999&color=000000&vCenter=true&width=550&height=130&lines=SangGwon+Lee">
+    <img align="middle" src="https://readme-typing-svg.demolab.com?font=Nunito&weight=850&size=76&duration=2000&pause=99999&color=000000&vCenter=true&width=550&height=130&lines=SangGwon+Lee" width="46%" alt="SangGwon Lee" />
   </picture>
   <a href="https://discord.ivl.is/">
     <animated-image data-catalyst="">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://discord.ivl.is/widget/music/785878811085766687?horizontal=1&hideControls=1&dark=1" data-target="animated-image.originalImage">
         <source media="(prefers-color-scheme: light)" srcset="https://discord.ivl.is/widget/music/785878811085766687?horizontal=1&hideControls=1" data-target="animated-image.originalImage">
-        <img align="middle" src="https://discord.ivl.is/widget/music/785878811085766687?horizontal=1&hideControls=1" width="41%" data-target="animated-image.originalImage">
+        <img align="middle" src="https://discord.ivl.is/widget/music/785878811085766687?horizontal=1&hideControls=1" width="48%" data-target="animated-image.originalImage">
       </picture>
     </animated-image>
   </a>
@@ -24,12 +24,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%230D1117&bgOpacity=100&text=%23FFFFFF&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0">
     <source media="(prefers-color-scheme: light)" srcset="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%23FFFFFF&bgOpacity=100&text=%23000000&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0">
-    <img align="middle" src="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%23FFFFFF&bgOpacity=100&text=%23000000&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0" width="54%" alt="Developer Stack">
+    <img align="middle" src="https://discord.ivl.is/widget/dev-language/card?name=Tech+Stack&stack=c%2Ccpp%2Cjava%2Ckotlin%2Cpython%2Cjavascript%2Creact%2Cdjango%2Cspring%2Cmysql%2Cmongodb%2Cpostgresql%2Cjupyter%2Canaconda%2Cnumpy%2Cpandas%2Cscipy%2Cpytorch%2Ctensorflow%2Ckeras%2Chuggingface%2Cscikitlearn%2Cgit%2Clinux%2Cdocker%2Cpostman%2Cselenium&bg=%23FFFFFF&bgOpacity=100&text=%23000000&textOpacity=100&accent=%23aa86fe&hideCount=1&hideEyebrow=1&fontScale=105&stackTop=0&stackRight=0&stackBottom=0&stackLeft=0" width="46%" alt="Developer Stack">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg">
-    <img align="middle" src="./profile-3d-contrib/profile-green-animate.svg" width="41%" alt="3D contribution graph">
+    <img align="middle" src="./profile-3d-contrib/profile-green-animate.svg" width="48%" alt="3D contribution graph">
   </picture>
 </p>
 
