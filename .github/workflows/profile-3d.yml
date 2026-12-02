@@ -23,7 +23,8 @@ jobs:
           python3 - <<'EOF'
           import re, glob
 
-          for path in glob.glob("profile-3d-contrib/profile-green*.svg"):
+          # light(profile-green*.svg) + dark(profile-night-green.svg) 모두 처리
+          for path in glob.glob("profile-3d-contrib/profile-*green*.svg"):
               with open(path, "r", encoding="utf-8") as f:
                   svg = f.read()
 
